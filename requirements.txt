@@ -2,3 +2,4 @@ mkdocs
 mkdocs-material
 numpy
 tqdm
+mkdocs-static-i18n
